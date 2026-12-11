@@ -15,7 +15,8 @@ import java.util.List;
 @Service
 public class StoreService {
 
-    private static final String BASE_URL = "http://localhost:8085/api";
+    @org.springframework.beans.factory.annotation.Value("${backend.base-url}")
+    private String BASE_URL;
     private final RestClient restClient;
     private final ObjectMapper objectMapper;
 
